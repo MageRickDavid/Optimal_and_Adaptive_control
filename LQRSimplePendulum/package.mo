@@ -1,4 +1,4 @@
-package LQRDoublePendulum
+package LQRSimplePendulum
   annotation(
     uses(Modelica(version = "4.1.0")));
-end LQRDoublePendulum;
+end LQRSimplePendulum;
